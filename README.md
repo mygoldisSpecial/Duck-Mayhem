@@ -25,7 +25,7 @@ Windows may say it does not know this program, because it is new and not signed.
 
 ## Your own songs
 
-Press MY SONGS in the launcher to use your own mp3 files as match music or boss music. They stay on your computer, just for some fun lil tweaks.
+Press MY SONGS in the launcher to use your own mp3 files as match music or boss music. They stay on your computer, just for some fun lil tweaks(If i were you, i would use the song Spectra By Chipzel to your own personal use for starlight since i cannot publicly publish an song without their permission, i sadly couldnt get a hold of Chipzel herself so, do what ya want with that info.
 
 ## Credits
 
